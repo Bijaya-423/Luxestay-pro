@@ -14,6 +14,7 @@ router = APIRouter()
 
 
 
+
 # REGISTER
 @router.post("/register")
 def register(data: RegisterSchema, db: Session = Depends(get_db)):
